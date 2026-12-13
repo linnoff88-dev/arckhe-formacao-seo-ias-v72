@@ -1,21 +1,21 @@
 {
   "id": "formacao-inemaseo-ias-v72",
   "lang": "es",
-  "url": "https://inematds.github.io/formacao-inemaseo-ias-v72/es/",
+  "url": "https://linnoff88-dev.github.io/arckhe-formacao-seo-ias-v72/es/",
   "nome": "inemaSEO 4 — En las IAs: AEO, GEO y sitios usados por agentes",
   "sub": "Formación inemaSEO · curso 4 de 7",
   "volta": {
     "t": "Área inemaSEO",
-    "href": "https://eventos.inema.pro/inemaseo/"
+    "href": "https://eventos.arckhe.pro/inemaseo/"
   },
   "lado_card": {
     "rot": "Formación inemaSEO",
     "t": "Curso 4 de 7",
     "texto": "Con la medición en las IAs ya en pie, el curso 5 pone agentes en la terminal para hacer lo repetitivo, siempre con compuerta humana.",
     "link": "Ir al curso 5",
-    "href": "https://inematds.github.io/formacao-inemaseo-agentes-v72/"
+    "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-ias-v72/formacao-inemaseo-agentes-v72/"
   },
-  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.2 · <a href=\"https://eventos.inema.pro/inemaseo/\">eventos.inema.pro/inemaseo</a> · <a href=\"https://github.com/inematds/inemaseo-metodo\">método inemaSEO (MIT)</a> · <a href=\"https://github.com/inematds/inemaseo-sistemas\">inemaseo-sistemas (MIT)</a> · <a href=\"https://inema.club/\">inema.club</a>",
+  "rodape": "ARCKHÉ AI · contenido abierto y gratuito · formato ARCKHÉ AI Learning v7.2 · <a href=\"https://eventos.arckhe.pro/inemaseo/\">eventos.arckhe.pro/inemaseo</a> · <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">método inemaSEO (MIT)</a> · <a href=\"https://github.com/linnoff88-dev/inemaseo-sistemas\">inemaseo-sistemas (MIT)</a> · <a href=\"https://arckhe/\">arckhe</a>",
   "videos": {},
   "inicio": {
     "kicker": "Formación inemaSEO · curso 4 de 7 · 8 clases",
@@ -24,7 +24,7 @@
     "cta": "Empezar por la clase 1",
     "cta2": {
       "t": "Ver el Área inemaSEO",
-      "href": "https://eventos.inema.pro/inemaseo/"
+      "href": "https://eventos.arckhe.pro/inemaseo/"
     },
     "capa_alt": "La dueña de una pequeña panadería lee una respuesta en el celular, detrás del mostrador.",
     "numeros": [
@@ -72,7 +72,7 @@
           "<b>4 En las IAs</b> (este curso): los paneles oficiales de IA, la medición de citas y el sitio listo para agentes.",
           "<b>5 Con Agentes</b> y <b>6 Profesional</b>: agentes haciendo lo repetitivo y SEO + IA como servicio.",
           "<b>7 Sistemas</b>: las 5 herramientas abiertas de inemaseo-sistemas, tu propio Semrush abierto.",
-          "Todos siguen el <a href=\"https://github.com/inematds/inemaseo-metodo\">método inemaSEO</a>, abierto (MIT), aplicado en los sitios del propio INEMA."
+          "Todos siguen el <a href=\"https://github.com/linnoff88-dev/inemaseo-metodo\">método inemaSEO</a>, abierto (MIT), aplicado en los sitios del propio ARCKHÉ AI."
         ]
       }
     ]

@@ -98,7 +98,7 @@
           "sub": "clave pública + aviso",
           "texto": [
             "Publica la clave en un archivo .txt en la raíz del sitio y avisa las URLs nuevas después de cada publicación. El script del método revisa el 200 antes de avisar.",
-            "En INEMA: 109 URLs avisadas con respuesta 202 el 24/09/2026 y 90 URLs con 200 el 02/10/2026."
+            "En ARCKHÉ AI: 109 URLs avisadas con respuesta 202 el 24/09/2026 y 90 URLs con 200 el 02/10/2026."
           ]
         },
         {
@@ -135,7 +135,7 @@
         {
           "rot": "botlog (inemaseo-sistemas)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas/ferramentas/botlog\n# copia el log del servidor (solo lectura)\nssh usuario@SEU_SERVIDOR 'cd /var/log/nginx; zcat -f access.log.*.gz; cat access.log.1 access.log' > /tmp/site.log\n# informe por finalidad, con IP verificada en las listas oficiales\npython3 botlog.py analisar /tmp/site.log --sitemap https://seusite.com/sitemap.xml --saida saida/site\n# LGPD: antes de compartir, guarda solo las líneas de robot con IP oficial\npython3 botlog.py filtrar /tmp/site.log --saida /tmp/so-robos.log"
+          "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-sistemas && cd inemaseo-sistemas/ferramentas/botlog\n# copia el log del servidor (solo lectura)\nssh usuario@SEU_SERVIDOR 'cd /var/log/nginx; zcat -f access.log.*.gz; cat access.log.1 access.log' > /tmp/site.log\n# informe por finalidad, con IP verificada en las listas oficiales\npython3 botlog.py analisar /tmp/site.log --sitemap https://seusite.com/sitemap.xml --saida saida/site\n# LGPD: antes de compartir, guarda solo las líneas de robot con IP oficial\npython3 botlog.py filtrar /tmp/site.log --saida /tmp/so-robos.log"
         }
       ],
       "saida": {
@@ -143,7 +143,7 @@
         "abas": [
           {
             "rot": "Salida capturada (19/10/2026)",
-            "html": "<p>botlog en el log real de desenho.inema.pro (05 a 19/10/2026), ya filtrado solo con robots de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"
+            "html": "<p>botlog en el log real de desenho.arckhe.pro (05 a 19/10/2026), ya filtrado solo con robots de IP oficial:</p><pre>8 linhas, 8 de robô (treino 6, busca 2); falsos 0\n\nrobo           finalidade  acessos  paginas  robots_txt  4xx/5xx\nGPTBot         treino      4        2        0           0\nClaudeBot      treino      2        2        1           0\nOAI-SearchBot  busca       2        1        2           1</pre>"
           },
           {
             "rot": "Muestra armada",
@@ -272,7 +272,7 @@
         },
         {
           "t": "inemaseo-sistemas: botlog (MIT)",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         }
       ]

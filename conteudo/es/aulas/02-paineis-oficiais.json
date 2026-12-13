@@ -115,7 +115,7 @@
         {
           "rot": "bing-ia · modelo (inemaseo-sistemas, MIT)",
           "icone": "terminal",
-          "conteudo": "git clone https://github.com/inematds/inemaseo-sistemas && cd inemaseo-sistemas/ferramentas/bing-ia\n# 1. importar los CSV exportados de AI Performance (páginas y grounding queries)\npython3 bing_ia.py importar ~/Downloads/ai-performance-*.csv --db dados/bing.sqlite\n# 2. cruzar con el historial de Search Console (gsc-historico)\npython3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site seusite.com --saida saida/seusite"
+          "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-sistemas && cd inemaseo-sistemas/ferramentas/bing-ia\n# 1. importar los CSV exportados de AI Performance (páginas y grounding queries)\npython3 bing_ia.py importar ~/Downloads/ai-performance-*.csv --db dados/bing.sqlite\n# 2. cruzar con el historial de Search Console (gsc-historico)\npython3 bing_ia.py relatorio --db dados/bing.sqlite --gsc-db ../gsc-historico/dados/gsc.sqlite --site seusite.com --saida saida/seusite"
         }
       ],
       "saida": {
@@ -248,7 +248,7 @@
         },
         {
           "t": "inemaseo-sistemas: bing-ia y las otras herramientas (MIT)",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         }
       ]
